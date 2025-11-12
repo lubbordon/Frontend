@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+
+}
+.título{
+    font-size: 50px;
+    text-align: center;
+}
+.subtítulo{
+    font-size: 25px;
+}
+
+.c1{
+    background-color: #2A7B9B;
+    color: azure;
+
+}
+.c2{
+    background-color: #57C785 ;
+    color: midnightblue;
+}
+.c3{
+    background-color: #EDDD53;
+    color: red;
+}
+.c4{
+    background-color: #27AECC;
+    color: black;
+}
+.c5{
+    background-color: #5FCFA6;
+    color: crimson;
+}
+.c6{
+    background-color: rgb(197, 201, 157);
+    color: rgb(23, 23, 88);
+}
+.c7{
+    background-color:rgb(170, 183, 148) ;
+    color: #112b35;
+}
+.c8{
+    background-color: rgb(159, 198, 157);
+    color: rgb(17, 58, 12);
+}
+.c9{
+    background-color: rgb(190, 176, 141);
+    color: rgb(68, 49, 25);
+}
+.c10{
+    background-color: rgb(206, 194, 119);
+    color: rgb(65, 14, 16);
+}
+.c11{
+    background-color: hsl(0, 100%, 22%);
+    color: rgb(218, 167, 174);
+}
+.c12{
+    background-color: hsl(326, 21%, 31%) ;
+    color: #470749;
+}
+.c13{
+    background-color: hsl(119, 14%, 47%) ;
+    color: #0a2c18;
+}
+.c14{
+    background-color: hsl(208, 59%, 21%) ;
+    color: #88c1da;
+}
+.c15{
+    background-color: hsl(342, 59%, 21%);
+    color: #e2a2e4;
+}

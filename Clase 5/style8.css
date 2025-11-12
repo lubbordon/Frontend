@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.t0{
+    font-weight: bold;
+    background-color: rgb(3, 3, 100);
+}
+.t5{
+    background-color: rgb(5, 5, 170);
+}
+
+.t10{
+    background-color: rgb(1, 60, 83);
+}
+
+.t15{
+    background-color: rgb(7, 152, 248);
+}
+ 
+.t20{
+    background-color: rgb(2, 160, 107);
+}
+
+.t25{
+    background-color: rgba(0, 255, 85, 0.877);
+}
+
+.t30{
+    background-color: rgb(95, 204, 6);
+}
+
+.t35{
+    background-color: rgb(127, 129, 2);
+}
+
+.t40{
+    background-color: rgb(251, 255, 0);
+}
+.t45{
+    background-color: rgb(236, 129, 29);
+}
+
+.t50{
+    font-weight: bold;
+    background-color: red;
+}

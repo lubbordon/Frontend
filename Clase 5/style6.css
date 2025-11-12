@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.mz{
+    color: red;
+}
+.ban{
+    color: yellow;
+}
+.per{
+    color: rgb(165, 202, 91);
+}
+.nar{
+    color: orange
+}
+.dur{
+    color: peru
+}
+.san{
+    color: green;
+}
+.kiw{
+    color: greenyellow;
+
+}
+.pom{
+    color: pink;
+}
+.mel{
+    color: rgb(236, 182, 128);
+}
+.lim{
+    color: greenyellow;
+}

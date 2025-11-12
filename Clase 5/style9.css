@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+
+}
+.titulo{
+    font-size: 45px;
+}
+.subtitulo{
+    font-size: 35px;
+}
+.titulo-h3{
+    font-size: 20px;
+}
+
+.fecha{
+    font-style: 10px;
+    color: rgb(179, 174, 174);
+}
+.ingreso{
+    color: green;
+}
+.egreso{
+    color: red;
+}

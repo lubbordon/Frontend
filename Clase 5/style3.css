@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.clase-título-principal{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+}
+
+.clase-p{
+    color: gray;
+    font-family: sans-serif;
+}
+
+a{
+    color: lightblue;
+}
+
+.italica{
+    font-style: italic;
+}
+
+.negrita{
+    font-weight: bold;
+}
+
+.tercer-p{
+    font-family:monospace;
+    font-style: italic;
+}
+

@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-size: 120px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 800px;    
+}
+
+body{
+    background-color: #212121;
+    color: #fafafa;
+}
+
+p{
+    font-size: 48px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600px; 
+}
+.nombre{
+    color: burlywood;
+}
+.estudiante{
+    color: chocolate;
+}
+.Bioquimica{
+    color: darkorchid;
+}
+.profe{
+    color: aquamarine;
+}
